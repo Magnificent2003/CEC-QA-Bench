@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="58.5 164.5 449 395.5" role="img" aria-labelledby="title">
+  <title id="title">CEC-QA Bench · 斜拉桥与规范书</title>
+  <g id="emblem" inkscape:groupmode="layer" inkscape:label="01 · 斜拉桥与规范书">
+    <rect id="tile" inkscape:label="蓝色底板" x="58.5" y="164.5" width="449" height="395.5" rx="40.5" fill="#081C80"/>
+    <g id="bridge" inkscape:label="斜拉桥" fill="#E5A707">
+      <path id="stay-left-outer" inkscape:label="左外索" d="M94 390 271 231V252L116.2 390Z"/>
+      <path id="stay-left-inner" inkscape:label="左内索" d="M171.6 390 271 262.7V285L189.5 390Z"/>
+      <path id="stay-right-inner" inkscape:label="右内索" d="M394.4 390 295 262.7V285L376.5 390Z"/>
+      <path id="stay-right-outer" inkscape:label="右外索" d="M472 390 295 231V252L449.8 390Z"/>
+      <path id="pylon" inkscape:label="桥塔" d="M272 210.5H294Q296.25 210.5 296.25 212.75V438H269.75V212.75Q269.75 210.5 272 210.5Z"/>
+    </g>
+    <path id="book" inkscape:label="展开的规范书" fill="#FFFFFF" fill-rule="evenodd" d="
+      M283 436.5
+      C266 404 234 386.3 183 386.3H90.5
+      Q84.25 386.3 84.25 392.5V481.5
+      C84.25 486 87.5 488.5 92.3 486.8
+      C123.5 475.4 151.8 468.3 182.5 468.3
+      C225.3 468.3 262.4 481 278.4 508.7
+      C280.3 512.2 285.7 512.2 287.6 508.7
+      C303.6 481 340.7 468.3 383.5 468.3
+      C414.2 468.3 442.5 475.4 473.7 486.8
+      C478.5 488.5 481.75 486 481.75 481.5V392.5
+      Q481.75 386.3 475.5 386.3H383
+      C332 386.3 300 404 283 436.5Z
+      M101.25 403H183C233 403 272.8 422 273 466.5V478.5
+      C251 461.2 219.4 451.5 182.5 451.5
+      C154 451.5 127.6 457.2 101.25 466Z
+      M464.75 403H383C333 403 293.2 422 293 466.5V478.5
+      C315 461.2 346.6 451.5 383.5 451.5
+      C412 451.5 438.4 457.2 464.75 466Z"/>
+  </g>
+</svg>

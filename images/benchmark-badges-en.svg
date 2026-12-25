@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="24" viewBox="0 0 414 24" role="img" aria-labelledby="title">
+  <title id="title">14,885 Chinese queries, 10 standards, single-positive clause judgments</title>
+  <g font-family="Verdana, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+    <g>
+      <rect width="126" height="24" rx="5" fill="#334155"/>
+      <path fill="#174D97" d="M66 0h55a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H66Z"/>
+      <text x="33" y="16.5">Queries</text>
+      <text x="96" y="16.5" font-weight="bold">14,885</text>
+    </g>
+    <g transform="translate(136)">
+      <rect width="114" height="24" rx="5" fill="#334155"/>
+      <path fill="#174D97" d="M80 0h29a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H80Z"/>
+      <text x="40" y="16.5">Standards</text>
+      <text x="97" y="16.5" font-weight="bold">10</text>
+    </g>
+    <g transform="translate(260)">
+      <rect width="154" height="24" rx="5" fill="#334155"/>
+      <path fill="#EDB83F" d="M50 0h99a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H50Z"/>
+      <text x="25" y="16.5">Qrels</text>
+      <text x="102" y="16.5" fill="#14294B" font-size="11" font-weight="bold">Single-positive</text>
+    </g>
+  </g>
+</svg>
