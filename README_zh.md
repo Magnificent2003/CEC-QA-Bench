@@ -134,28 +134,28 @@ Core-10 语料包含以下 10 部工程规范，共 127 章正文和 94 章条�
 
 CEC-QA Bench 采用**单正例协议**。每道题只指定一个经人工核实的**金标准根条款**。如果答案涉及多个相互引用的条款，则以引用链的起点为根条款。辅助条款和参考答案均不参与检索计分。一个文本块可对应多个源条款，只要其中任一条款的完整 ID 与根条款 ID 一致，该文本块即命中。
 
-五项指标对所有问题等权平均。设 $Q$ 为评测问题集合，$g_q$ 为问题 $q$ 的根条款，$L_q^K=(d_{q,1},\ldots,d_{q,K})$ 为去重后的前 $K$ 个检索结果。$r_q$ 表示首次命中根条款的名次，未命中时取 $+\infty$。$\mathbf{1}[\cdot]$ 为指示函数。
+五项指标对所有问题等权平均。设 $Q$ 为评测问题集合， $g_q$ 为问题 $q$ 的根条款， $L_q^K=(d_{q,1},\ldots,d_{q,K})$ 为去重后的前 $K$ 个检索结果。 $r_q$ 表示首次命中根条款的名次，未命中时取 $+\infty$。 $\mathbf{1}[\cdot]$ 为指示函数。
 
 ### 1. 条款定位
 
 **Recall@K** 衡量前 $K$ 项中至少一次命中根条款的问题占比。
 
 $$
-\operatorname{Recall}@K =
+\mathrm{Recall@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}[g_q\in L_q^K]
 $$
 
 **MRR@K** 对首次命中名次的倒数取平均。前 $K$ 项未命中时，该题得分为 0。
 
 $$
-\operatorname{MRR}@K =
+\mathrm{MRR@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\frac{\mathbf{1}[r_q\leq K]}{r_q}
 $$
 
 **nDCG@K** 在单正例条件下，按首次命中名次计算对数折损后的得分。
 
 $$
-\operatorname{nDCG}@K =
+\mathrm{nDCG@}K =
 \frac{1}{|Q|}\sum_{q\in Q}
 \begin{cases}
 \frac{1}{\log_2(r_q+1)}, & g_q\in L_q^K, \\
@@ -165,10 +165,10 @@ $$
 
 ### 2. 来源规范一致性
 
-**CtxPrec@K** 衡量前 $K$ 项中与根条款来自同一部规范的结果占比。设 $s(d)$ 为检索单元 $d$ 的来源规范，$S^{\mathrm{eval}}(q)=\{s(g_q)\}$。同一规范中的其他条款也计入该指标。
+**CtxPrec@K** 衡量前 $K$ 项中与根条款来自同一部规范的结果占比。设 $s(d)$ 为检索单元 $d$ 的来源规范， $S^{\mathrm{eval}}(q)=\lbrace s(g_q)\rbrace$。同一规范中的其他条款也计入该指标。
 
 $$
-\operatorname{CtxPrec}@K =
+\mathrm{CtxPrec@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\frac{1}{K}
 \sum_{i=1}^{K}\mathbf{1}[s(d_{q,i})\in S^{\mathrm{eval}}(q)]
 $$
@@ -176,7 +176,7 @@ $$
 **Noise@K** 是来源规范一致率的补数，数值越低越好。
 
 $$
-\operatorname{Noise}@K = 1-\operatorname{CtxPrec}@K
+\mathrm{Noise@}K = 1-\mathrm{CtxPrec@}K
 $$
 
 **结果不足时**，脚本仍以 $K$ 为分母，空缺位置不计为同源命中。排名文件中缺失的问题仍参与平均。该题前四项指标均为 0，Noise@K 为 1。
@@ -187,7 +187,7 @@ $$
 
 ### 1. 条款检索
 
-下表汇总了六种方法在全部 14,885 道题上的检索表现（$K=3$）。粗体标出各列最优值，↑ 表示越高越好，↓ 表示越低越好。
+下表汇总了六种方法在全部 14,885 道题上的检索表现（ $K=3$ ）。粗体标出各列最优值，↑ 表示越高越好，↓ 表示越低越好。
 
 | 检索方法 | Recall@3 ↑ | MRR@3 ↑ | nDCG@3 ↑ | Noise@3 ↓ |
 | --- | ---: | ---: | ---: | ---: |

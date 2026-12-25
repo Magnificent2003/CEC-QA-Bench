@@ -151,21 +151,21 @@ All five metrics weight queries equally. Let $Q$ denote the evaluation queries, 
 **Recall@K** is the fraction of queries with at least one hit in the top $K$.
 
 $$
-\operatorname{Recall}@K =
+\mathrm{Recall@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}[g_q\in L_q^K]
 $$
 
 **MRR@K** averages the reciprocal rank of the first hit. A query with no hit in the top $K$ contributes zero.
 
 $$
-\operatorname{MRR}@K =
+\mathrm{MRR@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\frac{\mathbf{1}[r_q\leq K]}{r_q}
 $$
 
 **nDCG@K** discounts the first hit by its rank. With one positive per query, the ideal gain is 1.
 
 $$
-\operatorname{nDCG}@K =
+\mathrm{nDCG@}K =
 \frac{1}{|Q|}\sum_{q\in Q}
 \begin{cases}
 \frac{1}{\log_2(r_q+1)}, & g_q\in L_q^K, \\
@@ -175,10 +175,10 @@ $$
 
 ### 2. Source-standard agreement
 
-**CtxPrec@K** measures the fraction of the top $K$ positions occupied by results from the same standard as the gold root clause. Let $s(d)$ denote the source standard of unit $d$ and $S^{\mathrm{eval}}(q)=\{s(g_q)\}$. A different clause from that same standard also counts toward this metric.
+**CtxPrec@K** measures the fraction of the top $K$ positions occupied by results from the same standard as the gold root clause. Let $s(d)$ denote the source standard of unit $d$ and $S^{\mathrm{eval}}(q)=\lbrace s(g_q)\rbrace$. A different clause from that same standard also counts toward this metric.
 
 $$
-\operatorname{CtxPrec}@K =
+\mathrm{CtxPrec@}K =
 \frac{1}{|Q|}\sum_{q\in Q}\frac{1}{K}
 \sum_{i=1}^{K}\mathbf{1}[s(d_{q,i})\in S^{\mathrm{eval}}(q)]
 $$
@@ -186,7 +186,7 @@ $$
 **Noise@K** is the complement of CtxPrec@K. Lower values indicate better source-standard agreement.
 
 $$
-\operatorname{Noise}@K = 1-\operatorname{CtxPrec}@K
+\mathrm{Noise@}K = 1-\mathrm{CtxPrec@}K
 $$
 
 For **short rankings**, the denominator stays fixed at $K$ even when fewer than $K$ distinct units are available. Empty positions contribute no source matches. A query missing from the run still counts in the average, with zero for the first four metrics and 1 for Noise@K.
@@ -197,7 +197,7 @@ For **short rankings**, the denominator stays fixed at $K$ even when fewer than 
 
 ### 1. Clause retrieval
 
-The table reports results for all six methods on 14,885 queries at $K \in \{1,3,5,10\}$. Higher Recall, MRR, and nDCG are better. Lower Noise is better.
+The table reports results for all six methods on 14,885 queries at $K \in \lbrace 1,3,5,10\rbrace$. Higher Recall, MRR, and nDCG are better. Lower Noise is better.
 
 <p align="center">
   <img src="images/tables/table-c3.svg" width="640" alt="Results for six retrieval methods at ranks 1, 3, 5, and 10. AECCode-RAG achieves Recall@3 of 0.7621, MRR@3 of 0.6930, nDCG@3 of 0.7108, and Noise@3 of 0.1743.">
